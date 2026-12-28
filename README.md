@@ -9,5 +9,5 @@ Full-stack Software Engineer.
 - [CargoProof](https://github.com/codewithmDEV/cargoproof) 
 
 ## 📫 Contact
-- Email: mohammedduale1738@gmail.com
+- Email: mohamad.ahmed.dev@gmail.com
 - LinkedIn: [Mohamed Ahmed](https://www.linkedin.com/in/mohamed-ahmed-2b8381456/)
